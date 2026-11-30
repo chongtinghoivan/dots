@@ -1,3 +1,6 @@
+## 30 Nov 2026
+- Renewed the Microsoft Certified: Fabric Data Engineer Associate certification. 
+ 
 ## 27 Nov 2026
 - Passed AI-300 exam and got the credential of [Microsoft Certified: Machine Learning Operations Engineer Associate](https://learn.microsoft.com/api/credentials/share/en-gb/CHONGTINGHO-8000/5EA9C10B0E575B8A?sharingId=540AA299083AF3D6)
 
