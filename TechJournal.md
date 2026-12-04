@@ -1,5 +1,5 @@
 ## 4 Dec 2026
-- Tested using Manus Cue to great multi-agent group for video creation and editing.
+- Tested using Manus Cue to great multi-agent group for video creation and editing. [Sample video](https://lnkd.in/p/gJ_fVr7H) posted to LinkedIn.
 
 ## 30 Nov 2026
 - Renewed the Microsoft Certified: Fabric Data Engineer Associate certification. 
