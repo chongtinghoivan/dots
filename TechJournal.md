@@ -1,3 +1,9 @@
+## 6 Dec 2026
+- Delivered a 1-hour talk on FinTech Information Literacy and Anti-Fraud Strategies in the Digital Era at Tung Chung Catholic School. The session focused on equipping participants with practical digital literacy skills to identify and defend against emerging financial scams in today's evolving tech landscape.
+
+## 5 Dec 2026
+- Tested creating tech explainer video using Manus Cue, and modified it to custom brand style and colour palette. See this "What is Foundry IQ" video in Cantonese, [Version 1](https://youtu.be/IilytiAaG-g?si=tfanVe8AA4NCGZyC) vs [Refined Version](https://youtu.be/jp0N27rxcIw)
+
 ## 4 Dec 2026
 - Tested using Manus Cue to great multi-agent group for video creation and editing. [Sample video](https://lnkd.in/p/gJ_fVr7H) posted to LinkedIn.
 
