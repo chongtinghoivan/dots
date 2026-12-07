@@ -1,5 +1,5 @@
 ## 7 Dec 2026
-- Delivered a 2-hr Microsoft Copilot Training to senior management colleagues of RSM Hong Kong.
+- Delivered a 2-hr Microsoft Copilot AI enablement Training to senior management colleagues of RSM Hong Kong.
 
 ## 6 Dec 2026
 - Delivered a 1-hour talk on FinTech Information Literacy and Anti-Fraud Strategies in the Digital Era at Tung Chung Catholic School. The session focused on equipping participants with practical digital literacy skills to identify and defend against emerging financial scams in today's evolving tech landscape.
