@@ -1,3 +1,6 @@
+## 9 Dec 2026
+- Delivered a 4-hr AI training session to colleagues of Audio Description Association (Hong Kong)
+
 ## 8 Dec 2026
 - Rebuilt the google play store app "Running Fan" to a [web app](https://runningfan.ivanchong.com/) with Google sign-in, audio upload and habit log that looks like the Contribution Graph GitHub. Now in test-user stage. [Demo video](https://lnkd.in/p/gnuWNjGy) shared in my LinkedIn post. May further explore developing a phase 2 version that can support other users to sign up and sign in. 
 
