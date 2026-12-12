@@ -1,3 +1,6 @@
+## 11 Dec 2026
+- Delivered a 2-hr AI training session to Grace at Preface HQ.
+
 ## 10 Dec 2026
 - Delivered a 1-hr AI training session on Microsoft Copilot and AI Agents to colleagues of SecuRex 思得力保安科技有限公司.
 
