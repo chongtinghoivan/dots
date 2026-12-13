@@ -1,3 +1,8 @@
+## 13 Dec 2026
+- Built a [face-masking app](https://lnkd.in/p/g3_y-sCF) using Meta Muse's Space to blur faces in an uploaded image.
+
+- Built an app using Meta Muse's Space to [log my AI training sessions delivered](https://lnkd.in/p/gbVkJKtF) and provide myself a weekly update to motivate myself to continue on the AI training journey. The app also has a feature to help me draft social media post content and select photo of different sizes (square, landscape mode, portrait mode) for the weekly training update.
+
 ## 11 Dec 2026
 - Delivered a 2-hr AI training session to Grace at Preface HQ.
 
