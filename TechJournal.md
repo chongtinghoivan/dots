@@ -1,3 +1,6 @@
+## 15 Dec 2026
+- Built a [Screenshots to PDF](https://lnkd.in/p/gXkenV29) app which allows upload of screenshots, cutting off the status bar (showing time, WiFi, battery level), and output a PDF for posting to LinkedIn. The app helps content creators who need to post to LinkedIn using PDF format but want to save the time cropping the images' status bar info (time, Wi-Fi, battery level) taken from mobile screenshots.
+
 ## 14 Dec 2026
 - Delivered a 1-hr online AI training session on Microsoft Copilot, AI Agents and Cowork to senior management of Asiapack Ltd.
 
