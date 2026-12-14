@@ -1,3 +1,6 @@
+## 14 Dec 2026
+- Delivered a 1-hr online AI training session on Microsoft Copilot, AI Agents and Cowork to senior management of Asiapack Ltd.
+
 ## 13 Dec 2026
 - Built a [face-masking app](https://lnkd.in/p/g3_y-sCF) using Meta Muse's Space to blur faces in an uploaded image. The app allows cropping top part info(time, battery level, wifi signal) of screenshots from mobile phone, also saving the cropped photos as PDF. The cropped photos are also downloadable to mobile phone.
 
