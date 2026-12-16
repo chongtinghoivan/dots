@@ -1,3 +1,6 @@
+## 16 Dec 2026
+- Acted as teaching assistant for a 3.5 hour AI training session for over 30 members from The Hotel Controllers and Accountants Association of Hong Kong at Preface HQ.
+
 ## 15 Dec 2026
 - Built the 3rd app ["Screenshots to PDF"](https://lnkd.in/p/gXkenV29)  with Meta Muse Spaces which allows upload of screenshots, cutting off the status bar (showing time, WiFi, battery level), and output a PDF for posting to LinkedIn. The app helps content creators who need to post to LinkedIn using PDF format but want to save the time cropping the images' status bar info (time, Wi-Fi, battery level) taken from mobile screenshots.
 - Delivered a 1-hr online AI training session on Microsoft Copilot, AI Agents and Cowork to 20+ department heads and the solutions engineers of Wellent.
