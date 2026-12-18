@@ -1,3 +1,8 @@
+## 18 Dec 2026
+- Conducted a 2 hr AI consultation to 7 colleagues of [Friends of the Earth](https://foe.org.hk/), sharing the features of Microsoft Copilot features and AI Agents building. Also shared about running local LLM using LM Studio and introduced Lark for database management.
+
+- Delivered a 2-hr AI training session to Grace at Preface HQ, sharing about how to build Apps with Meta Muse Spaces.
+
 ## 16 Dec 2026
 - Acted as teaching assistant for a 3.5 hour AI training session for over 30 members from The Hotel Controllers and Accountants Association of Hong Kong at Preface HQ.
 
