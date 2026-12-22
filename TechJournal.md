@@ -1,3 +1,9 @@
+## 22 Dec 2026
+- Delivered a 1-hr online AI training session on Microsoft Copilot and AI Agents to colleagues of Heliservices.
+  
+## 21 Dec 2026
+- Passed the AB-731 Exam and certified as [Microsoft Certified: AI Transformation Leader](https://learn.microsoft.com/api/credentials/share/en-us/CHONGTINGHO-8000/A215F350885BE10F?sharingId=540AA299083AF3D6)
+
 ## 18 Dec 2026
 - Conducted a 2 hr AI consultation to 7 colleagues of [Friends of the Earth](https://foe.org.hk/), sharing the features of Microsoft Copilot features and AI Agents building. Also shared about running local LLM using LM Studio and introduced Lark for database management.
 
@@ -8,7 +14,7 @@
 
 ## 15 Dec 2026
 - Built the 3rd app ["Screenshots to PDF"](https://lnkd.in/p/gXkenV29)  with Meta Muse Spaces which allows upload of screenshots, cutting off the status bar (showing time, WiFi, battery level), and output a PDF for posting to LinkedIn. The app helps content creators who need to post to LinkedIn using PDF format but want to save the time cropping the images' status bar info (time, Wi-Fi, battery level) taken from mobile screenshots.
-- Delivered a 1-hr online AI training session on Microsoft Copilot, AI Agents and Cowork to 20+ department heads and the solutions engineers of Wellent.
+- Delivered a 1-hr online AI training session on Microsoft Copilot, AI Agents and Cowork to 20+ department heads and the solutions engineers of Wellent SMARTS HK.
 - Built the 4th app with Meta Muse Spaces named [“Jazz & Improvisation”](https://lnkd.in/p/g2W7Hpqt). This app is designed with gamified elements like how Duolingo works. Apart from exercises designed to help me master jazz & improvisation basics, it also has a jam room which allows transposing to different keys for the backing loops.
 - Turned the ["Screenshots to PDF"](https://lnkd.in/p/gXkenV29) Muse Spaces app into a web app ["Screenshot PDF Creator"](https://screenshots.ivanchong.com/) and deployed to Cloudflare. Added the following features: multi-lingual support (28 languages), enabled cropping both top and bottom part of the image uploaded, added LinkedIn button, added favicon, added Christmas theme. [Wishing you all an early Merry Christmas](https://lnkd.in/p/gsZSaFBj)!
 
