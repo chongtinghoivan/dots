@@ -1,3 +1,6 @@
+## 23 Dec 2026
+- Passed the DP-800 Exam and certified as [Microsoft Certified: SQL AI Developer Associate](https://learn.microsoft.com/api/credentials/share/en-gb/CHONGTINGHO-8000/7884E6B972490F95?sharingId=540AA299083AF3D6)
+
 ## 22 Dec 2026
 - Delivered a 1-hr online AI training session on Microsoft Copilot and AI Agents to colleagues of Heliservices.
   
