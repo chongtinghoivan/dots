@@ -1,3 +1,7 @@
+## 24 Dec 2026
+- First time tested using Tailscale and Screen Mirroring to remote into my home MacBook Pro.
+- Configured Qwen4 at MacBook Pro, and tested it with Cherry Studio on tool usage.
+
 ## 23 Dec 2026
 - Passed the DP-800 Exam and certified as [Microsoft Certified: SQL AI Developer Associate](https://learn.microsoft.com/api/credentials/share/en-gb/CHONGTINGHO-8000/7884E6B972490F95?sharingId=540AA299083AF3D6)
 
