@@ -1,3 +1,7 @@
+## 26 Dec 2026
+- Built a Muse Fleet MacOS app for multiple Muse account management.
+- Built a ProfileBrowser iOS app that works like ego lite browser that can keep different profiles and spaces.
+
 ## 25 Dec 2026
 - Tested using Meta Muse Network for multi personal Muse accounts orchestration and task delegation.
 - Enhanced the presentation of staff notation and numbered notation rendered from musicxml file.
